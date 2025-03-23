@@ -39,14 +39,14 @@
 ## Label Rules
 
 ### 0 系
-Issue の優先度です。
+Issue の優先度です
 
 - 0.優先度 (高)
 - 0.優先度 (中)
 - 0.優先度 (低)
 
 ### 1 系
-Issue の種別です。
+Issue の種別です
 
 - 1.feature
 - 1.bugfix
@@ -54,3 +54,22 @@ Issue の種別です。
 - 1.refactor
 - 1.documentation
 - 1.other
+
+## Version Rules
+
+セマンティックバージョニングを採用する
+
+### 形式
+```:txt
+Major.Minor.Patch
+```
+
+### VerUpの条件
+
+- Major
+  - 互換性のない変更の場合
+- Minor
+  - 後方互換性があり機能性を追加した場合
+- Patch
+  - 後方互換性を伴うバグ修正をした場合
+
